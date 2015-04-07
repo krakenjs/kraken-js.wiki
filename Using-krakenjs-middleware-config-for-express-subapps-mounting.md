@@ -29,7 +29,7 @@ module.exports = function() {
 ``` js
 {
     "middleware": {
-        "envRouter" : {
+        "subapp" : {
             "enabled" : true,
             "priority": 100 /*your appropriate priority*/,
             "module": {
