@@ -2,7 +2,7 @@
 
 * Defining a factory that returns a router 
 
-```
+``` js
 //in path/to/controller
 var express = require('express');
 var router = express.Router();
@@ -19,7 +19,7 @@ module.exports = function() {
 
 * Including the factory on your middleware config in `<env>.json`
 
-```
+``` js
 {
     "middleware": {
         "envRouter" : {
