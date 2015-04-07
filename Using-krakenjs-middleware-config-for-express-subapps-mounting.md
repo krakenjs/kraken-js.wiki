@@ -1,4 +1,4 @@
-* Defining a factory that returns an app 
+* Defining a factory function that returns an app 
 
 ``` js
 //in 'subapp' module's index.js
