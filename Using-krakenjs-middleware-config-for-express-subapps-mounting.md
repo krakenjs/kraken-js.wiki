@@ -1,4 +1,4 @@
-* Defining a factory that returns a router 
+* Defining a factory that returns an app 
 
 ``` js
 //in 'subapp' module's index.js
