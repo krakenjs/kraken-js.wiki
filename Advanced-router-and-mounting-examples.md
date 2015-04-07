@@ -5,13 +5,14 @@
 ``` js
 //in path/to/controller
 var express = require('express');
-var router = express.Router();
-
-router.get('/login', require('path/to/loginMiddleware'));
-router.post('/login', require('path/to/loginPostMiddleware'));
-router.get('some/other/route', require('path/to/otherRouteMiddleware'));
 
 module.exports = function() {
+  var router = express.Router();
+
+  router.get('/login', require('path/to/loginMiddleware'));
+  router.post('/login', require('path/to/loginPostMiddleware'));
+  router.get('some/other/route', require('path/to/otherRouteMiddleware'));
+
   return router;
 }
 
@@ -26,7 +27,7 @@ module.exports = function() {
             "enabled" : true,
             "priority": 100 /*your appropriate priority*/,
             "module": {
-                "name": "path/to/controller"
+                "name": "path:./path/to/controller"
             }
         }
     }
