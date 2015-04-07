@@ -9,9 +9,10 @@ var express = require('express');
 module.exports = function() {
   var router = express.Router();
 
-  router.get('/login', require('path/to/loginMiddleware'));
-  router.post('/login', require('path/to/loginPostMiddleware'));
-  router.get('/some/other/route', require('path/to/otherRouteMiddleware'));
+  // path in `require`s below will be relative to this file
+  router.get('/login', require('./path/to/loginMiddleware'));
+  router.post('/login', require('./path/to/loginPostMiddleware'));
+  router.get('/some/other/route', require('./path/to/otherRouteMiddleware'));
 
   return router;
 }
