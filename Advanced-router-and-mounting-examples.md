@@ -11,7 +11,7 @@ module.exports = function() {
 
   router.get('/login', require('path/to/loginMiddleware'));
   router.post('/login', require('path/to/loginPostMiddleware'));
-  router.get('some/other/route', require('path/to/otherRouteMiddleware'));
+  router.get('/some/other/route', require('path/to/otherRouteMiddleware'));
 
   return router;
 }
