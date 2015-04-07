@@ -1,4 +1,4 @@
-### Using middleware config to setup environment specific routes
+### Using kraken-js middleware config to setup environment specific routes
 
 * Defining a factory that returns a router 
 
