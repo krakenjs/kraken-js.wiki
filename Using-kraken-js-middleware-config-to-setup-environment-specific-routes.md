@@ -1,4 +1,4 @@
-* Defining a factory that returns a router 
+* Defining a factory function that returns a router 
 
 ``` js
 //in path/to/controller
