@@ -1,8 +1,9 @@
 * Defining a factory that returns a router 
 
 ``` js
-//in path/to/app
+//in 'subapp' module's index.js
 var express = require('express');
+var jade = require('jade');
 
 module.exports = function() {
   var app = express();
@@ -10,8 +11,10 @@ module.exports = function() {
   //setup anything app specific
 
    // view engine
+   app.set('view engine', 'jade');
 
-   // view paths
+   // view paths - relative to the module's path
+   app.set('views', './views')
 
    // routes
 
@@ -33,7 +36,7 @@ module.exports = function() {
             "enabled" : true,
             "priority": 100 /*your appropriate priority*/,
             "module": {
-                "name": "path:./path/to/app"
+                "name": "subapp"
             }
         }
     }
