@@ -1,4 +1,4 @@
-* Defining a factory function that returns an app 
+* This module exports a function which returns an app 
 
 ``` js
 //in 'subapp' module's index.js
@@ -27,7 +27,7 @@ module.exports = function() {
 
 ```
 
-* Including the factory on your middleware config in `<env>.json`
+* Include the `subapp` module in `<env>.json`'s middleware section
 
 ``` js
 {
