@@ -5,8 +5,8 @@
 This pattern will require authentication for all routes namespaced under `/auth`.
 
 Building from the kraken-js default of mounting routes from `/routes/index.js`:
-* the `lib/auth` module (see here) will check authentication before the built-in router for all `/auth/*` routes.
-* Any protected routes will be mounted via `/routes/auth.js`
+* the `lib/auth` module ([see here](https://github.com/jasisk/middleware-patterns/blob/master/lib/auth.js)) will check authentication before the built-in router for all `/auth/*` routes.
+* Any protected routes will be mounted via `/routes/auth.js` ([see here](https://github.com/jasisk/middleware-patterns/blob/master/routes/auth.js))
 
 ```js
 {
