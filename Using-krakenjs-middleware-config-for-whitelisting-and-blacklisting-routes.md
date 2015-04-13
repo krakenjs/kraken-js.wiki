@@ -1,5 +1,8 @@
 ## Whitelisting
 
+### All routes with same starting path
+
+This pattern will require authentication for all routes namespaced under `/auth`
 ```js
 {
   "middleware": {
@@ -23,5 +26,9 @@
     }
   }
 }
-
 ```
+
+Any routes defined under different namespaces will not require authentication per this configuration.
+
+#### Try it yourself
+Clone [middleware-patterns](https://github.com/jasisk/middleware-patterns) and run the [whitelist pattern](https://github.com/jasisk/middleware-patterns/blob/master/README.md#whitelist-pattern).
