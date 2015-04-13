@@ -1,8 +1,6 @@
 ## Whitelisting
 
-### All routes with same starting path
-
-This pattern will require authentication for all routes namespaced under `/auth`.
+### Routes under a single namespace
 
 Building from the kraken-js default of mounting routes from `/routes/index.js`:
 * the `lib/auth` module ([see here](https://github.com/jasisk/middleware-patterns/blob/master/lib/auth.js)) will check authentication before the built-in router for all `/auth/*` routes.
