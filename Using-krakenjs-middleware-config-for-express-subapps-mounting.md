@@ -1,4 +1,4 @@
-* This module exports a function which returns an app 
+This module exports a function which returns an app 
 
 ``` js
 //in 'subapp' module's index.js
@@ -27,7 +27,7 @@ module.exports = function() {
 
 ```
 
-* Include the `subapp` module in `<env>.json`'s middleware section
+Then we include the `subapp` module in `<env>.json`'s middleware section
 
 ``` js
 {
