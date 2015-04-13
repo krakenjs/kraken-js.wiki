@@ -17,7 +17,7 @@ module.exports = function() {
 
 ```
 
-* Including the router module in `<env>.json`'s middleware section
+* Include the router module in `<env>.json`'s middleware section
 
 ``` js
 {
