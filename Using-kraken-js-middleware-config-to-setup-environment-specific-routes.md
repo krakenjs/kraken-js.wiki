@@ -33,3 +33,5 @@ module.exports = function() {
 }
 
 ```
+
+If you'd like to quickly run an example yourself, clone [middleware-patterns](https://github.com/jasisk/middleware-patterns) and run the [subapp pattern](https://github.com/jasisk/middleware-patterns#subapp-pattern).
