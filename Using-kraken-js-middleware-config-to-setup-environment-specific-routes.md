@@ -1,4 +1,4 @@
-* Defining a factory function that returns a router 
+* Define a module that exports a function that returns a router 
 
 ``` js
 //in path/to/controller
@@ -17,7 +17,7 @@ module.exports = function() {
 
 ```
 
-* Including the factory on your middleware config in `<env>.json`
+* Including the router module in `<env>.json`'s middleware section
 
 ``` js
 {
