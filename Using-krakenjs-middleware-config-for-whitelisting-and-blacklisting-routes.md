@@ -41,14 +41,15 @@ Clone [middleware-patterns](https://github.com/jasisk/middleware-patterns) and r
 The blacklist pattern relies on the way express builds its route-map, internally. Each route you define is converted to an equivalent RegExp by means of the [`path-to-regexp` module](https://github.com/pillarjs/path-to-regexp). We can exploit this fact to build a route with one or more negative lookaheads:
 
 ```js
-"auth": {
-  "priority": 119,
-  "enabled": true,
-  "route": "\/((?!$))((?!login))((?!logout))*", //run on every route EXCEPT /login and /logout
-    "module": {
-      "name": "path:./lib/auth"
-    }
-  },
+"middleware": {
+  "auth": {
+    "priority": 119,
+    "enabled": true,
+    "route": "\/((?!$))((?!login))((?!logout))*", //run on every route EXCEPT /login and /logout
+      "module": {
+        "name": "path:./lib/auth"
+      }
+    },
 ```
 ### warning
 If you use the blacklist pattern, verify the generated regex is what you want. You can generate the regex with [`path-to-regex@0.1.3`](https://github.com/pillarjs/path-to-regexp/tree/v0.1.3) and check it against a regex visualizer like [regulex](http://jex.im/regulex). **Don't forget about optional trailing slashes.**
