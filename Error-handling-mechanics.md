@@ -1,5 +1,3 @@
-# Generally
-
 There are several ways in which an error may occur, and depending on how, it will be handled differently.
 
 ### Synchronously thrown errors in middleware / routes
