@@ -1,0 +1,1 @@
+Hello, there! You are probably looking for [this page](https://github.com/krakenjs/kraken-js/wiki/Using-krakenjs-middleware-config-for-allowlisting-and-blocklisting-routes)!
